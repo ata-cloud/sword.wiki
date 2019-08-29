@@ -1,1 +1,1 @@
-<img src="https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/logo/logo-simple.png" alt="apollo-logo" width="20%">
+>阿塔云sword是开源的多源多租多云管理平台
